@@ -1,0 +1,6 @@
+{
+  "name": "BiasharaSync Video Maker",
+  "description": "Create Nairobi night anime stories with Jesse, Mum, and Purity using custom voice recording, Kenyan AI character voices, Afrobeats soundtracks, and rain-soaked neon scenes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
